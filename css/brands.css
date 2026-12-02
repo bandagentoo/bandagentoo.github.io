@@ -45,8 +45,9 @@
 
 /* Amazon Music */
 .button-amazon-music {
-	--button-text:#000000;
-	--button-background:#25D1DA;
+	--button-text:#FFFFFF;
+	/* --button-background:#25D1DA; */
+	--button-border:1px solid #25D1DA;
 }
 
 /* Apple App Store */
@@ -73,7 +74,8 @@
 /* Apple Music Alt */
 .button-apple-music-alt {
 	--button-text:#ffffff;
-	background-image:linear-gradient(to bottom,#FB5C74,#FA233B);
+	/* background-image:linear-gradient(to bottom,#FB5C74,#FA233B); */
+	--button-border:1px solid #FB5C74;
 }
 
 /* Apple Podcasts */
@@ -92,7 +94,8 @@
 /* Bandcamp */
 .button-bandcamp {
 	--button-text:#ffffff;
-	--button-background:#1d9fc3;
+	/* --button-background:#1d9fc3; */
+	--button-border:1px solid #1d9fc3;
 }
 
 /* Behance */
@@ -459,13 +462,15 @@
 /* SoundCloud */
 .button-soundcloud {
 	--button-text:#ffffff;
-	--button-background:#ff5500;
+	/* --button-background:#ff5500; */
+  --button-border: 1px solid #ff5500;
 }
 
 /* Spotify */
 .button-spotify {
-	--button-text:#191414;
-	--button-background:#1db954;
+	--button-text:#ffffff;
+	/* --button-background:#1db954; */
+  --button-border: 1px solid #1db954;
 }
 
 /* Spotify Alt */
@@ -613,8 +618,8 @@
 /* YouTube Music */
 .button-yt-music {
 	--button-text:#ffffff;
-	--button-background:#282828;
-	--button-border:1px solid #FFFFFF;
+	/* --button-background:#282828; */
+	--button-border:1px solid #ff0000;
 }
 
 /* YouTube Alt */
@@ -634,4 +639,11 @@
 	--button-text:#ffffff;
 	--button-background:#0B5CFF;
   --button-border:1px solid #FFFFFF;
+}
+
+/* Deezer */
+.button.button-deezer {
+  --button-text: #ffffff;
+  --button-background: #00000;
+  --button-border: 1px solid #a238ff;
 }

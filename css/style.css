@@ -54,6 +54,13 @@
 	font-family:"Open Sans",system-ui;
     font-weight:400;
 	line-height:1.6;
+  background-image: url("/images/foto\ borrada.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
 }
 
 /* Base Typography Settings
@@ -323,4 +330,30 @@ ul li {
 	font-style:normal;
 	font-weight:800;
 	src:url('../fonts/open-sans-v34-vietnamese_latin-ext_latin_hebrew_greek-ext_greek_cyrillic-ext_cyrillic-800.woff2') format('woff2');
+}
+
+.icon-social {
+	width:1.5rem;
+	height:1.5rem;
+	margin-right:0.5rem;
+	flex-shrink:0;
+}
+
+.release-img {
+	width:5rem;
+  height:5rem;
+	margin-right:0.5rem;
+	flex-shrink:0;
+}
+
+.release-button {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+
+.icon-release {
+	width:1.1rem;
+	height:1.1rem;
+	margin-right:0.5rem;
+	flex-shrink:0;
 }
