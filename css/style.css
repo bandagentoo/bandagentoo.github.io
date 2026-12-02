@@ -357,3 +357,10 @@ ul li {
 	margin-right:0.5rem;
 	flex-shrink:0;
 }
+
+.yt-img {
+	width:5rem;
+  height:3rem;
+	margin-right:0.5rem;
+	flex-shrink:0;
+}
