@@ -79,19 +79,32 @@
             <h1>Gentoo</h1>
 
             <p style="margin-bottom: 2px;">Lançamento!!! Ouça o nosso mais novo single:</p>
-            <a class="button release-button" style="border: 1px solid rgba(255, 255, 255, 0.3); padding: 5px; justify-content: center; max-width: 300px;" href="https://open.spotify.com/intl-pt/track/27heYFUTrnjytF9qPD2xDO?si=bee443ecec09446c" target="_blank">
+            <button onclick="openPopup()" class="button release-button" style="border: 1px solid rgba(255, 255, 255, 0.3); padding: 5px; justify-content: center; max-width: 300px;" href="https://open.spotify.com/intl-pt/track/27heYFUTrnjytF9qPD2xDO?si=bee443ecec09446c" target="_blank">
               <img class="release-img" src="images/maracanau.jpg"></img>
               <div style="display: flex; flex-direction: column; justify-content: center; color: #ffffff; gap: 5px; align-items: center;">
                 Maracanaú - Gentoo
                 <div style="display: flex; justify-content: center; align-items: center; font-size: 12px;">
-                  <img class="icon-release" src="images/icons/spotify.png"></img> 
+                  <!-- <img class="icon-release" src="images/icons/spotify.png"></img>  -->
                   <div style="display: flex; gap: 7px">
+                    <div>2026</div> 
                     <div>•</div> 
                     <div>Single</div>
                   </div>
                 </div>
               </div>
-            </a>
+            </button>
+
+            <dialog id="popup" class="popup">
+              <span onclick="closePopup()" class="close-btn">X</span>
+              <div class="popup-iframe">
+                <iframe
+                  id="iframe"
+                  data-src="https://ditto.fm/maracanau-gentoo"
+                  frameborder="0"
+                  allow="autoplay; encrypted-media"
+                ></iframe>
+              </div>
+            </dialog>
 
             <p style="margin-bottom: 2px;">Assista ao primeiro vlog do canal:</p>
             <a class="button release-button" style="border: 1px solid rgba(255, 255, 255, 0.3); padding: 5px; justify-content: center; max-width: 350px;" href="https://www.youtube.com/watch?v=ob48_yC3kbw" target="_blank">
@@ -151,5 +164,30 @@
   </div>
 
 </body>
+  <script>
+    const modal = document.getElementById('popup');
+    const iframe = document.getElementById('iframe');
+
+    function openPopup() {
+      if (!iframe.src) {
+        iframe.src = iframe.getAttribute('data-src');
+      }
+      modal.showModal();
+    }
+
+    function closePopup() {
+      modal.close();
+    }
+
+    modal.addEventListener('close', () => {
+      iframe.removeAttribute('src');
+    });
+
+    modal.addEventListener('click', (event) => {
+      if(event.target === modal) {
+        modal.close();
+      }
+    });
+  </script>
 
 </html>
